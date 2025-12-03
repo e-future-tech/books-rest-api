@@ -1,0 +1,21 @@
+{
+  "name": "crud_books",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Eric S",
+  "license": "ISC",
+  "description": "Books library",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "express-ejs-layouts": "^2.5.1",
+    "express-validator": "^7.3.1",
+    "mysql2": "^3.15.3",
+    "sequelize": "^6.37.7"
+  }
+}
